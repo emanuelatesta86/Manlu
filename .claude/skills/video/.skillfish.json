@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "video",
+  "owner": "ellyseum",
+  "repo": "claude-vision",
+  "path": "skills/video",
+  "branch": "main",
+  "sha": "9e9b97e4659f71c8170fa795e9d18f454f06e583",
+  "source": "manual"
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "clipboard",
+  "owner": "ellyseum",
+  "repo": "claude-vision",
+  "path": "skills/clipboard",
+  "branch": "main",
+  "sha": "fa5407d558ca549256d81409a061ed653dcac0ab",
+  "source": "manual"
+}

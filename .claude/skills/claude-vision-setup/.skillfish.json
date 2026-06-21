@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "claude-vision-setup",
+  "owner": "ellyseum",
+  "repo": "claude-vision",
+  "path": "skills/claude-vision-setup",
+  "branch": "main",
+  "sha": "29260cfdebf466d4ae38ec542385b1d9ba871f2f",
+  "source": "manual"
+}

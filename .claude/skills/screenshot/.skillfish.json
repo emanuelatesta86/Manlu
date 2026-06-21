@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "screenshot",
+  "owner": "ellyseum",
+  "repo": "claude-vision",
+  "path": "skills/screenshot",
+  "branch": "main",
+  "sha": "9f12f798954a90aa6d994c51d499e1d8285c8968",
+  "source": "manual"
+}

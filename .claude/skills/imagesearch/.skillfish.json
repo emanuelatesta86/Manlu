@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "imagesearch",
+  "owner": "ellyseum",
+  "repo": "claude-vision",
+  "path": "skills/imagesearch",
+  "branch": "main",
+  "sha": "18ec1bd46f21bd2e6e75adffe44322d1dcbebfa5",
+  "source": "manual"
+}
